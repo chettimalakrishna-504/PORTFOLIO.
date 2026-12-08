@@ -50,6 +50,13 @@ PORTFOLIO_ITEMS = [
         'description': 'Using IoT and Arduino boards with IR sensors to build vehicles that detect distance.',
         'image': 'project_robots.jpg',
         'technologies': ['IoT', 'Arduino', 'IR sensors']
+    },
+    {
+        'id': 4,
+        'title': 'AI WORKFLOW INTELLIGENCE AND RESUME ANALYZER',
+        'description': 'A job-oriented AI platform for job market analysis, resume skill extraction, skill gap analysis, ML role and skill matching, GenAI career recommendations, RAG-based learning assistance, agentic career workflows, what-if skill simulation, and progress tracking.',
+        'image': 'project_ai_workflow.jpg',
+        'technologies': ['Python', 'FastAPI', 'Machine Learning', 'GenAI', 'RAG', 'Agentic AI', 'NLP']
     }
 ]
 
@@ -137,7 +144,7 @@ def index():
     if message:
         flash(message, 'info')
     
-    return render_template('index.html', projects=PORTFOLIO_ITEMS[:3], skills=SKILLS)
+    return render_template('index.html', projects=PORTFOLIO_ITEMS, skills=SKILLS)
 
 @app.route('/about')
 def about():

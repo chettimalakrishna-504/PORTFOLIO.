@@ -51,6 +51,11 @@
       "description": "Using IoT and Arduino boards with IR sensors to build vehicles that detect distance.",
       "tools": ["IoT", "Arduino", "IR sensors"],
       "highlight": true
+    },
+    {
+      "title": "AI WORKFLOW INTELLIGENCE AND RESUME ANALYZER",
+      "description": "A job-oriented AI platform for job market analysis, resume skill extraction, skill gap analysis, ML role and skill matching, GenAI career recommendations, RAG-based learning assistance, agentic career workflows, what-if skill simulation, and progress tracking.",
+      "tools": ["Python", "FastAPI", "Machine Learning", "GenAI", "RAG", "Agentic AI", "NLP"]
     }
   ],
   "certifications": [
