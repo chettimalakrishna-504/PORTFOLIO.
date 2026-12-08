@@ -181,7 +181,30 @@ body {
     background: linear-gradient(135deg, var(--primary-color) 0%, #1e40af 100%);
     color: white;
     padding: 6rem 0;
+}
+
+.hero-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 280px;
+    grid-template-areas: "content photo";
+    align-items: center;
+    gap: 3rem;
+}
+
+.hero-photo {
+    grid-area: photo;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hero-content {
+    grid-area: content;
     text-align: center;
+}
+
+.hero-content .hero-buttons {
+    justify-content: center;
 }
 
 .profile-image {
@@ -217,6 +240,10 @@ body {
     color: #ff69b4;
     font-size: 1.1rem;
     opacity: 1;
+}
+
+.hero-photo .profile-tagline {
+    margin-bottom: 0;
 }
 
 .hero-content h1 {
@@ -639,6 +666,24 @@ body {
     display: grid;
     grid-template-columns: 2fr 1fr;
     gap: 3rem;
+}
+
+.about-profile {
+    text-align: center;
+}
+
+.about-profile-image {
+    display: block;
+    width: 180px;
+    height: 180px;
+    margin: 0 auto;
+    object-fit: cover;
+    border: 4px solid var(--primary-color);
+    border-radius: 50%;
+}
+
+.about-profile .profile-tagline {
+    margin-bottom: 0;
 }
 
 .about-text h2 {
@@ -1974,6 +2019,22 @@ blockquote {
     .profile-image {
         width: 140px;
         height: 140px;
+    }
+
+    .hero-layout {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "photo"
+            "content";
+        gap: 2rem;
+    }
+
+    .hero-content {
+        text-align: center;
+    }
+
+    .hero-content .hero-buttons {
+        justify-content: center;
     }
 
     .section-title h2 {

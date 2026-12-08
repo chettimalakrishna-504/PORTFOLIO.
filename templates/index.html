@@ -5,14 +5,18 @@
 {% block content %}
 <div class="hero-section">
     <div class="container">
-        <div class="hero-content">
-            <img class="profile-image" src="{{ url_for('static', filename='images/profile.jpg') }}" alt="{{ site_resume.name }}">
-            <p class="profile-tagline">DATA SCIENTIST</p>
-            <h1 class="hero-title">{{ site_resume.name }}</h1>
-            <p class="hero-subtitle"><strong>B.Tech Computer Science Engineer</strong> | Full-Stack &amp; ML Enthusiast</p>
-            <div class="hero-buttons">
-                <a href="{{ url_for('portfolio') }}" class="btn btn-primary">View My Projects</a>
-                <a href="{{ url_for('contact') }}" class="btn btn-secondary">Get In Touch</a>
+        <div class="hero-layout">
+            <div class="hero-content">
+                <h1 class="hero-title">{{ site_resume.name }}</h1>
+                <p class="hero-subtitle"><strong>B.Tech Computer Science Engineer</strong> | Full-Stack &amp; ML Enthusiast</p>
+                <div class="hero-buttons">
+                    <a href="{{ url_for('portfolio') }}" class="btn btn-primary">View My Projects</a>
+                    <a href="{{ url_for('contact') }}" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+            <div class="hero-photo">
+                <img class="profile-image" src="{{ url_for('static', filename='images/profile.jpg') }}" alt="{{ site_resume.name }}">
+                <p class="profile-tagline">DATA SCIENTIST</p>
             </div>
         </div>
     </div>
