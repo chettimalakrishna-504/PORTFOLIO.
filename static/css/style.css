@@ -184,6 +184,25 @@ body {
     text-align: center;
 }
 
+.profile-image {
+    display: block;
+    width: 180px;
+    height: 180px;
+    margin: 0 auto 1.5rem;
+    object-fit: cover;
+    border: 4px solid white;
+    border-radius: 50%;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+.portfolio-profile {
+    margin-bottom: 2rem;
+}
+
+.portfolio-profile .profile-image {
+    border-color: var(--primary-color);
+}
+
 .hero-content h1 {
     font-size: 3rem;
     margin-bottom: 1rem;
@@ -1934,6 +1953,11 @@ blockquote {
 
     .hero-content h1 {
         font-size: 2rem;
+    }
+
+    .profile-image {
+        width: 140px;
+        height: 140px;
     }
 
     .section-title h2 {

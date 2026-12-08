@@ -16,6 +16,10 @@
             <h2>All Projects</h2>
             <p class="section-subtitle">Here's a collection of my recent work</p>
         </div>
+
+        <div class="portfolio-profile">
+            <img class="profile-image" src="{{ url_for('static', filename='images/profile.jpg') }}" alt="{{ site_resume.name }}">
+        </div>
         
         <div class="filter-buttons">
             <button class="filter-btn active" onclick="filterProjects('all')">All</button>
